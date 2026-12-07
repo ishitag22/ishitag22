@@ -1,23 +1,96 @@
-👋 Hi, I’m **Ishita** — a passionate Software Developer with a strong foundation in full-stack development.  
-I build clean, scalable applications and love learning new technologies to solve real-world problems.  
-Whether it’s web, mobile, or backend systems, I’m always striving to write elegant, efficient code and deliver quality solutions.
-
-✨ Currently exploring: Modern JavaScript, React, .NET, Cloud & AI.
-🚀 Always learning | 💡 Always building | 🤝 Always open to collaboration
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ishitag22) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ishitagaur4@gmail.com) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ishitag22&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ishitag22&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ishitag22&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ishitag22&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
+<div align="center">
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Ishita+%F0%9F%91%8B;Full-Stack+Software+Developer;Always+learning+%7C+Always+building%22 alt="Typing SVG" />
+ 
+<p>
+<a href="https://www.linkedin.com/in/ishitag22"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ishitagaur4@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+ 
+</div>
+ 
 ---
-[![](https://visitcount.itsvg.in/api?id=ishitag22&icon=0&color=0)](https://visitcount.itsvg.in)
+ 
+## 👩‍💻 About Me
+ 
+I'm a passionate **Software Developer** with a strong foundation in full-stack development. I build clean, scalable applications across web, mobile and backend systems, and I love learning new technologies to solve real-world problems.
+ 
+- 🔭 Currently exploring: **Modern JavaScript, React, .NET, Cloud & AI**
+
+- 🚀 Always learning &nbsp;|&nbsp; 💡 Always building &nbsp;|&nbsp; 🤝 Always open to collaboration
+ 
+---
+ 
+## 💻 Tech Stack
+ 
+<details open>
+<summary><b>Languages</b></summary>
+<br>
+ 
+<img src="https://skillicons.dev/icons?i=cs,cpp,java,js,dart,html,css&theme=dark" />
+ 
+</details>
+ 
+<details open>
+<summary><b>Frameworks & Libraries</b></summary>
+<br>
+ 
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,dotnet,flutter,bootstrap&theme=dark" />
+<br><br>
+<img src="https://img.shields.io/badge/JavaFX-FF0000?style=for-the-badge&logo=javafx&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+ 
+</details>
+ 
+<details open>
+<summary><b>Databases & Cloud</b></summary>
+<br>
+ 
+<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,aws,azure,gcp,netlify&theme=dark" />
+ 
+</details>
+ 
+<details open>
+<summary><b>Tools & Workflow</b></summary>
+<br>
+ 
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,jira,notion&theme=dark" />
+<br><br>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+ 
+</details>
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ishitag22&show_icons=true&theme=tokyonight&hide_border=true%22 />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishitag22&layout=compact&theme=tokyonight&hide_border=true%22 />
+ 
+<br>
+ 
+<img src="https://nirzak-streak-stats.vercel.app/?user=ishitag22&theme=tokyonight&hide_border=true" />
+ 
+</div>
+ 
+<details>
+<summary><b>🔝 Top contributed repos</b> (click to expand)</summary>
+<br>
+ 
+<img src="https://github-contributor-stats.vercel.app/api?username=ishitag22&limit=5&theme=dark&combine_all_yearly_contributions=true%22 />
+ 
+</details>
+ 
+---
+ 
+<div align="center">
+ 
+<a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=ishitag22&icon=0&color=0" /></a>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" />
+ 
+</div>
+ 
